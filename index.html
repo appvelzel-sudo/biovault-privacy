@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zásady ochrany osobních údajů – BioVault CZ</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f7f5ef;
+  --card: #ffffff;
+  --ink: #1f2620;
+  --mute: #5d675f;
+  --line: #dfe2d8;
+  --leaf: #2f6b4f;
+  --leafbg: #e5f2ea;
+  --ambbg: #fbf3dc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141714;
+    --card: #1d211d;
+    --ink: #e7ebe5;
+    --mute: #a3ada4;
+    --line: #2f352f;
+    --leaf: #7cc39e;
+    --leafbg: #1d3328;
+    --ambbg: #33301f;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+header {
+  background: var(--leaf);
+  color: #fff;
+  padding: 18px 20px;
+}
+header .wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+}
+nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.45);
+  background: rgba(255,255,255,0.14);
+  font-weight: 600;
+  font-size: 14px;
+}
+nav a:hover {
+  background: rgba(255,255,255,0.25);
+}
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+section.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+h2 {
+  margin-top: 0;
+  font-size: 24px;
+  color: var(--leaf);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+h3 {
+  margin-top: 20px;
+  font-size: 18px;
+}
+ul {
+  padding-left: 20px;
+}
+li {
+  margin-bottom: 6px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-size: 15px;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: var(--leafbg);
+  font-weight: 600;
+}
+.notice {
+  background: var(--ambbg);
+  border-left: 4px solid var(--leaf);
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin: 14px 0;
+}
+.mute {
+  color: var(--mute);
+  font-size: 14px;
+}
+a {
+  color: var(--leaf);
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>BioVault CZ – Zásady ochrany osobních údajů</h1>
+    <nav aria-label="Jazyk / Language / Sprache">
+      <a href="#cs">Čeština</a>
+      <a href="#en">English</a>
+      <a href="#de">Deutsch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="cs" class="card">
+    <h2>Zásady ochrany osobních údajů – BioVault CZ</h2>
+    <p class="mute">Platné od 10. 12. 2026</p>
+    <p>BioVault CZ je informační pomůcka pro vyhledávání a porovnávání odborných studií a poznatků tradiční a integrativní medicíny. Aplikaci jsme navrhli tak, aby o vás věděla co nejméně a vaše data zůstala jen u vás.</p>
+
+    <h3>Co aplikace ukládá a kde</h3>
+    <ul>
+      <li>Vaše sledovaná témata, poznámky, nápovědy a uložené nálezy se ukládají <strong>pouze ve vašem zařízení</strong>.</li>
+      <li>Jsou <strong>zašifrované</strong> algoritmem AES-256-GCM. Klíč se odvozuje z vašeho hlavního hesla (PBKDF2-SHA256, 600 000 opakování, náhodná sůl) přímo v zařízení.</li>
+      <li>Hlavní heslo se nikde neukládá a nikam neodesílá. Bez něj data nikdo nepřečte, ani autor aplikace. Zapomenuté heslo proto nejde obnovit.</li>
+      <li>Aplikace nemá uživatelské účty, registraci ani vlastní server. Nepoužívá reklamy, analytiku, sledovací nástroje ani cookies třetích stran.</li>
+      <li>Záloha do cloudu Google je vypnutá. Data přenášíte jen vlastní zašifrovanou zálohou (tlačítko „Exportovat šifrovanou zálohu“), kterou sami exportujete a kam ji uložíte, rozhodujete vy.</li>
+    </ul>
+
+    <h3>Co aplikace odesílá na internet</h3>
+    <p>Aby mohla vyhledávat studie a překládat, posílá aplikace šifrovaným spojením (HTTPS) na veřejné odborné služby <strong>jen vyhledávací dotazy a texty k překladu</strong>. Nikdy neposílá vaše heslo, poznámky, uložené nálezy, zálohy ani údaje o zařízení nebo poloze.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Služba</th>
+          <th>Co dostane</th>
+          <th>K čemu</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Europe PMC (EMBL-EBI)</td>
+          <td>odborné vyhledávací pojmy vytvořené z vašeho zadání; pokud vestavěný slovník zadaný popis nerozpozná, odejde samotný dotaz (případně přeložený do angličtiny přes MyMemory, pokud je zapnutý online překlad)</td>
+          <td>vyhledání studií</td>
+        </tr>
+        <tr>
+          <td>CrossRef</td>
+          <td>odborné vyhledávací pojmy vytvořené z vašeho zadání; pokud vestavěný slovník zadaný popis nerozpozná, odejde samotný dotaz (případně přeložený do angličtiny přes MyMemory, pokud je zapnutý online překlad)</td>
+          <td>vyhledání studií a odborných zpráv</td>
+        </tr>
+        <tr>
+          <td>MyMemory (Translated)</td>
+          <td>jen při zapnutém online překladu: název a abstrakt studie, kterou chcete přeložit, a dotaz, který vestavěný slovník nerozpozná (k převodu do angličtiny)</td>
+          <td>automatický překlad</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Do vyhledávání prosím nepište jména, rodná čísla ani jiné identifikační údaje.</p>
+    <p>Tyto služby při spojení běžně vidí IP adresu zařízení, jako u každé webové stránky. Řídí se vlastními zásadami ochrany soukromí. Online překlad můžete v aplikaci v sekci „Trezor a zálohy“ kdykoli vypnout, aplikace pak překládá jen vestavěným offline slovníkem.</p>
+    <p><strong>Kontrola na pozadí (Android):</strong> pokud ji zapnete, aplikace si mimo zašifrovaný trezor uloží jen vyhledávací dotazy sledovaných témat (ne vaše poznámky ani nálezy), aby je mohla zhruba 3× denně zkontrolovat v Europe PMC. Většinou jde o vygenerované anglické odborné pojmy. Když vestavěný slovník popis tématu nerozpozná, je součástí dotazu i váš text (přeložený do angličtiny přes MyMemory, pokud je zapnutý online překlad). Oznámení o nových nálezech neprozrazuje, o jaké téma jde. Kontrolu můžete kdykoli vypnout.</p>
+
+    <h3>Oprávnění v Androidu</h3>
+    <ul>
+      <li><strong>Internet</strong> – vyhledávání studií a překlad.</li>
+      <li><strong>Oznámení</strong> – upozornění na nové nálezy, jen když je zapnete.</li>
+    </ul>
+    <p>Aplikace nežádá polohu, kontakty, fotoaparát, mikrofon ani přístup k souborům.</p>
+
+    <h3>Smazání dat</h3>
+    <p>Všechna data smažete odinstalováním aplikace nebo vymazáním dat aplikace v nastavení Androidu. Protože data neukládáme u sebe, nemáme co mazat na naší straně.</p>
+
+    <h3>Děti a mladiství</h3>
+    <p>Aplikace je určena dospělým. Není určena dětem a mladistvým do 18 let a vědomě od nich žádné údaje nesbírá.</p>
+
+    <h3>Zdravotní upozornění</h3>
+    <div class="notice">BioVault CZ je informační pomůcka a agregátor poznatků. Nenahrazuje odbornou lékařskou péči ani individuální posouzení. U vážných nebo akutních potíží vyhledejte lékaře nebo volejte 155 nebo 112.</div>
+
+    <h3>Změny zásad</h3>
+    <p>Pokud se zásady změní, aktualizovanou verzi zveřejníme na této stránce s novým datem platnosti.</p>
+
+    <h3>Kontakt</h3>
+    <p>Dotazy k ochraně soukromí i zpětnou vazbu pište na <a href="mailto:appvelzel@gmail.com">appvelzel@gmail.com</a>.</p>
+  </section>
+
+  <section id="en" class="card">
+    <h2>Privacy Policy – BioVault CZ</h2>
+    <p class="mute">Effective: 10 December 2026</p>
+    <p>BioVault CZ is an information aid for finding and comparing scientific studies and findings from traditional and integrative medicine. We designed the app to know as little about you as possible and to keep your data with you.</p>
+
+    <h3>What the app stores and where</h3>
+    <ul>
+      <li>Your watched topics, notes, hints and saved findings are stored <strong>only on your device</strong>.</li>
+      <li>They are <strong>encrypted</strong> with AES-256-GCM. The key is derived from your master password (PBKDF2-SHA256, 600,000 iterations, random salt) on the device itself.</li>
+      <li>The master password is never stored or sent anywhere. Without it nobody can read the data, not even the developer. A forgotten password therefore cannot be recovered.</li>
+      <li>The app has no user accounts, no sign-up and no server of its own. It uses no ads, analytics, tracking tools or third-party cookies.</li>
+      <li>Google cloud backup is turned off. You move data only with your own encrypted backup (the “Export encrypted backup” button), which you export yourself and store wherever you choose.</li>
+    </ul>
+
+    <h3>What the app sends over the internet</h3>
+    <p>To search for studies and translate, the app sends <strong>only search queries and texts to translate</strong> over an encrypted connection (HTTPS) to public scientific services. It never sends your password, notes, saved findings, backups, or device or location data.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>What it receives</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Europe PMC (EMBL-EBI)</td>
+          <td>medical search terms generated from your input; if the built-in dictionary does not recognise your wording, the query itself is sent (translated into English via MyMemory if online translation is on)</td>
+          <td>finding studies</td>
+        </tr>
+        <tr>
+          <td>CrossRef</td>
+          <td>medical search terms generated from your input; if the built-in dictionary does not recognise your wording, the query itself is sent (translated into English via MyMemory if online translation is on)</td>
+          <td>finding studies and scientific reports</td>
+        </tr>
+        <tr>
+          <td>MyMemory (Translated)</td>
+          <td>only when online translation is on: the title and abstract of the study you want translated, and a query the built-in dictionary does not recognise (for translation into English)</td>
+          <td>machine translation</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Please do not enter names, ID numbers or other identifying details in searches.</p>
+    <p>These services normally see your device’s IP address when connecting, as with any website, and follow their own privacy policies. You can turn off online translation at any time in the app under “Vault &amp; backups”; the app then translates only with its built-in offline dictionary.</p>
+    <p><strong>Background checks (Android):</strong> if you turn them on, the app keeps only the search queries for your watched topics (not your notes or findings) outside the encrypted vault, so it can check Europe PMC about three times a day. These are mostly generated English medical terms. If the built-in dictionary does not recognise a topic, the query also contains your own wording (translated into English via MyMemory if online translation is on). Notifications about new findings do not reveal the topic. You can turn background checks off at any time.</p>
+
+    <h3>Android permissions</h3>
+    <ul>
+      <li><strong>Internet</strong> – searching studies and translation.</li>
+      <li><strong>Notifications</strong> – alerts about new findings, only if you turn them on.</li>
+    </ul>
+    <p>The app does not request location, contacts, camera, microphone or file access.</p>
+
+    <h3>Deleting data</h3>
+    <p>You delete all data by uninstalling the app or clearing its data in Android settings. Because we do not store your data, there is nothing to delete on our side.</p>
+
+    <h3>Children and minors</h3>
+    <p>The app is intended for adults. It is not intended for anyone under 18 and does not knowingly collect any data from them.</p>
+
+    <h3>Health notice</h3>
+    <div class="notice">BioVault CZ is an information aid and an aggregator of findings. It does not replace professional medical care or individual assessment. In serious or acute situations see a doctor or call your local emergency number (112 in the EU).</div>
+
+    <h3>Changes to this policy</h3>
+    <p>If this policy changes, we will publish the updated version on this page with a new effective date.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about privacy and feedback: <a href="mailto:appvelzel@gmail.com">appvelzel@gmail.com</a>.</p>
+  </section>
+
+  <section id="de" class="card">
+    <h2>Datenschutzerklärung – BioVault CZ</h2>
+    <p class="mute">Gültig ab: 10. Dezember 2026</p>
+    <p>BioVault CZ ist eine Informationshilfe zum Finden und Vergleichen wissenschaftlicher Studien und Erkenntnisse der traditionellen und integrativen Medizin. Wir haben die App so gestaltet, dass sie so wenig wie möglich über Sie weiß und Ihre Daten bei Ihnen bleiben.</p>
+
+    <h3>Was die App speichert und wo</h3>
+    <ul>
+      <li>Ihre beobachteten Themen, Notizen, Hinweise und gespeicherten Funde werden <strong>ausschließlich auf Ihrem Gerät</strong> gespeichert.</li>
+      <li>Sie sind mit AES-256-GCM <strong>verschlüsselt</strong>. Der Schlüssel wird direkt auf dem Gerät aus Ihrem Master-Passwort abgeleitet (PBKDF2-SHA256, 600.000 Durchläufe, zufälliges Salt).</li>
+      <li>Das Master-Passwort wird nirgends gespeichert und nirgendwohin gesendet. Ohne es kann niemand die Daten lesen, auch nicht der Entwickler. Ein vergessenes Passwort lässt sich deshalb nicht wiederherstellen.</li>
+      <li>Die App hat keine Benutzerkonten, keine Registrierung und keinen eigenen Server. Sie verwendet keine Werbung, keine Analyse- oder Tracking-Tools und keine Cookies von Drittanbietern.</li>
+      <li>Die Google-Cloud-Sicherung ist ausgeschaltet. Daten übertragen Sie nur mit Ihrem eigenen verschlüsselten Backup (Schaltfläche „Verschlüsseltes Backup exportieren“), das Sie selbst exportieren und speichern, wo Sie möchten.</li>
+    </ul>
+
+    <h3>Was die App über das Internet sendet</h3>
+    <p>Zum Suchen und Übersetzen sendet die App über eine verschlüsselte Verbindung (HTTPS) <strong>nur Suchanfragen und zu übersetzende Texte</strong> an öffentliche wissenschaftliche Dienste. Sie sendet niemals Ihr Passwort, Ihre Notizen, gespeicherten Funde, Backups oder Geräte- und Standortdaten.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Dienst</th>
+          <th>Was er erhält</th>
+          <th>Wofür</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Europe PMC (EMBL-EBI)</td>
+          <td>aus Ihrer Eingabe erzeugte Fachbegriffe; erkennt das eingebaute Wörterbuch Ihre Beschreibung nicht, wird die Anfrage selbst gesendet (über MyMemory ins Englische übersetzt, wenn die Online-Übersetzung eingeschaltet ist)</td>
+          <td>Suche nach Studien</td>
+        </tr>
+        <tr>
+          <td>CrossRef</td>
+          <td>aus Ihrer Eingabe erzeugte Fachbegriffe; erkennt das eingebaute Wörterbuch Ihre Beschreibung nicht, wird die Anfrage selbst gesendet (über MyMemory ins Englische übersetzt, wenn die Online-Übersetzung eingeschaltet ist)</td>
+          <td>Suche nach Studien und Fachberichten</td>
+        </tr>
+        <tr>
+          <td>MyMemory (Translated)</td>
+          <td>nur bei eingeschalteter Online-Übersetzung: Titel und Abstract der Studie, die Sie übersetzen möchten, sowie eine vom eingebauten Wörterbuch nicht erkannte Anfrage (zur Übersetzung ins Englische)</td>
+          <td>maschinelle Übersetzung</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Bitte geben Sie bei der Suche keine Namen, Ausweis- oder Versicherungsnummern oder andere identifizierende Angaben ein.</p>
+    <p>Diese Dienste sehen beim Verbindungsaufbau üblicherweise die IP-Adresse Ihres Geräts, wie bei jeder Website, und folgen ihren eigenen Datenschutzrichtlinien. Die Online-Übersetzung können Sie in der App im Bereich „Tresor &amp; Backups“ jederzeit ausschalten; die App übersetzt dann nur mit ihrem eingebauten Offline-Wörterbuch.</p>
+    <p><strong>Hintergrundprüfung (Android):</strong> Wenn Sie sie einschalten, speichert die App außerhalb des verschlüsselten Tresors nur die Suchanfragen Ihrer beobachteten Themen (nicht Ihre Notizen oder Funde), um sie etwa dreimal täglich in Europe PMC zu prüfen. Meist sind das erzeugte englische Fachbegriffe. Erkennt das eingebaute Wörterbuch ein Thema nicht, enthält die Anfrage auch Ihre eigene Formulierung (über MyMemory ins Englische übersetzt, wenn die Online-Übersetzung eingeschaltet ist). Benachrichtigungen über neue Funde verraten das Thema nicht. Sie können die Prüfung jederzeit ausschalten.</p>
+
+    <h3>Android-Berechtigungen</h3>
+    <ul>
+      <li><strong>Internet</strong> – Suche nach Studien und Übersetzung.</li>
+      <li><strong>Benachrichtigungen</strong> – Hinweise auf neue Funde, nur wenn Sie sie einschalten.</li>
+    </ul>
+    <p>Die App fordert keinen Zugriff auf Standort, Kontakte, Kamera, Mikrofon oder Dateien an.</p>
+
+    <h3>Löschen von Daten</h3>
+    <p>Alle Daten löschen Sie, indem Sie die App deinstallieren oder ihre Daten in den Android-Einstellungen löschen. Da wir Ihre Daten nicht speichern, gibt es auf unserer Seite nichts zu löschen.</p>
+
+    <h3>Kinder und Jugendliche</h3>
+    <p>Die App richtet sich an Erwachsene. Sie ist nicht für Personen unter 18 Jahren bestimmt und erhebt wissentlich keine Daten von ihnen.</p>
+
+    <h3>Gesundheitshinweis</h3>
+    <div class="notice">BioVault CZ ist eine Informationshilfe und ein Aggregator von Erkenntnissen. Die App ersetzt keine ärztliche Behandlung oder individuelle Beurteilung. Bei ernsten oder akuten Beschwerden suchen Sie einen Arzt auf oder rufen Sie 112 an.</div>
+
+    <h3>Änderungen</h3>
+    <p>Wenn sich diese Datenschutzerklärung ändert, veröffentlichen wir die aktualisierte Version auf dieser Seite mit einem neuen Gültigkeitsdatum.</p>
+
+    <h3>Kontakt</h3>
+    <p>Fragen zum Datenschutz und Feedback: <a href="mailto:appvelzel@gmail.com">appvelzel@gmail.com</a>.</p>
+  </section>
+</main>
+</body>
+</html>
